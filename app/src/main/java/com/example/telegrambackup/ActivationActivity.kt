@@ -44,7 +44,7 @@ class ActivationActivity : AppCompatActivity() {
         })
         codeInput = EditText(this).apply {
             hint = "XXXX-XXXX-XXXX"
-            singleLine = true
+            setSingleLine(true)
             setText(prefs.activationCode)
         }
         root.addView(codeInput, LinearLayout.LayoutParams(-1, -2))
